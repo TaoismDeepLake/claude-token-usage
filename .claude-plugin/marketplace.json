@@ -1,0 +1,13 @@
+{
+  "name": "token-usage",
+  "owner": {
+    "name": "TaoismDeepLake"
+  },
+  "plugins": [
+    {
+      "name": "token-usage",
+      "source": "./",
+      "description": "在侧边面板里看每个对话用了多少 token、命中多少缓存。"
+    }
+  ]
+}

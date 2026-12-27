@@ -1,0 +1,5 @@
+__pycache__/
+*.csv
+cache.json
+dist/
+.claude-plugin/types/
