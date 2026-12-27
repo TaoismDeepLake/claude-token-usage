@@ -2,5 +2,6 @@
   "name": "token-usage",
   "version": "0.1.0",
   "description": "在侧边面板里看每个对话用了多少 token、命中多少缓存。支持 Claude Code、Codex、Antigravity，只读本机日志。",
+  "license": "MIT",
   "types": "./types/index.d.ts"
 }

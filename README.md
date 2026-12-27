@@ -32,3 +32,7 @@ claude plugin install token-usage --marketplace TaoismDeepLake/claude-token-usag
 ## 不装插件，直接在命令行用
 
 `python token_usage.py`，可加 `--days 30`、`--top 30`、`--app claude|codex|agy`、`--find 标题里的字`、`--csv 文件.csv`。
+
+## 许可证
+
+[MIT](LICENSE)
